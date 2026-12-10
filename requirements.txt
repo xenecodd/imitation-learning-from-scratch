@@ -1,0 +1,25 @@
+# Core dependencies for Stages 1 & 2 (2D simulator, PyTorch training, visualization)
+# Verified in WSL2 Ubuntu 24.04, Python 3.12, CUDA 12.8 (RTX 4060 8 GB)
+torch>=2.5.0
+torchvision>=0.20.0
+numpy==2.2.6
+pillow==12.3.0
+matplotlib==3.11.2
+imageio==2.38.1
+imageio-ffmpeg==0.6.0
+torchinfo>=1.8.0
+
+# Additional dependencies for Stages 3 & 4 (LIBERO 3D manipulation):
+# Install LeRobot pinned at commit b9cb121c with LIBERO extras:
+#   git clone https://github.com/huggingface/lerobot.git
+#   cd lerobot && git checkout b9cb121c
+#   pip install -e ".[smolvla,libero]"
+#
+# Verified LIBERO environment versions from pip freeze:
+#   torch==2.11.0+cu128
+#   torchvision==0.26.0+cu128
+#   mujoco==3.8.1
+#   hf-libero==0.1.4
+#   robosuite==1.4.0
+#   gymnasium==1.4.0
+#   datasets==4.8.5

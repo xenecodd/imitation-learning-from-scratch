@@ -1,0 +1,38 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+
+# Model checkpoints, cached tensors, and raw recordings
+*.pt
+*.pth
+*.safetensors
+*.rrd
+*.mp4
+*.avi
+*.mov
+checkpoints/
+eval_videos*/
+01_2d_nav_bc/data/*.pt
+02_2d_mini_vla_film/data/*.pt
+/data/
+
+# Large generated local HTML viewers
+eval_live.html
+eval_vla_live.html
+
+# OS / editor / local notes
+.DS_Store
+*:Zone.Identifier
+.vscode/
+.idea/
+CLAUDE.local.md
+HANDOFF*.md
+CODEX_HANDOFF.md
+.playwright-mcp/
