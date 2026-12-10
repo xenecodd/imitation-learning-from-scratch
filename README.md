@@ -1,4 +1,4 @@
-# Bottom-to-Top Robot Learning: From 2D Behavior Cloning to 3D Manipulation Transformers
+# Imitation Learning from Scratch: From 2D Behavior Cloning & Mini-VLA to 3D Manipulation Transformers
 
 From-scratch PyTorch implementations of visuomotor robot policies, progressing step by step from a 2D navigation sandbox to 3D dual-camera manipulation in [LIBERO](https://libero-project.github.io/) (MuJoCo). Every architectural component (`SpatialSoftmax`, RT-1 style `FiLM`, `Action Chunking`, `MultiHeadAttention`, `TransformerBlock`, learned `action_queries`) was written from scratch, tested in closed-loop rollouts, and debugged through direct measurement rather than black-box tuning.
 
@@ -97,7 +97,7 @@ Stage 2 (`02_2d_mini_vla_film`) uses a 12-command Turkish toy vocabulary (`18` t
 ## Repository Layout
 
 ```text
-bottom-to-top-robot-learning/
+imitation-learning-from-scratch/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
